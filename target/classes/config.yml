@@ -1,0 +1,4 @@
+teleport-delay: 5
+request-timeout: 30
+cooldown: 10
+

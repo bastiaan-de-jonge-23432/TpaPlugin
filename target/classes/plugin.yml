@@ -1,0 +1,8 @@
+name: DonutTPA
+version: 1.0
+main: me.server.donuttpa.Donuttpa
+api-version: 1.20
+
+commands:
+  tpa:
+  tpahere:
